@@ -1,3 +1,5 @@
+
+
 # SalivaForum
 
 A forum build by Laravel, Chinese named “乱炖社区”.
@@ -53,4 +55,10 @@ MAIL_PASSWORD=xxxxxxxxxxxxxxxx
 MAIL_ENCRYPTION=ssl
 MAIL_FROM_ADDRESS=${MAIL_USERNAME}
 MAIL_FROM_NAME=your-app-name
+```
+
+Create database tables.
+
+```
+$ php artisan migrate
 ```
